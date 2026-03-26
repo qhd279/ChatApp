@@ -1,0 +1,119 @@
+.side-navbar {
+    width: 70px;
+    background: #007bff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 0;
+    color: #d3d7da;
+}
+
+.nav-logo {
+    font-size: 30px;
+    color: #f2f3f4;
+    margin-bottom: 30px;
+}
+
+.nav-links {
+    list-style: none;
+    flex: 1;
+}
+
+.nav-links li {
+    font-size: 20px;
+    margin-bottom: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.nav-links li:hover,
+.nav-links li.active {
+    color: white;
+}
+
+.nav-avatar {
+    position: relative;
+    cursor: pointer;
+}
+
+.nav-avatar .avatar-img,
+.nav-avatar .avatar-placeholder {
+    border: 2px solid #3498db;
+}
+
+/* Avatar Popup Menu */
+.avatar-menu {
+    position: absolute;
+    bottom: 0;
+    left: 55px; /* Xuất hiện bên phải avatar */
+    background: white;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    border-radius: 8px;
+    width: 160px;
+    z-index: 2000;
+    animation: fadeIn 0.2s ease-out;
+}
+
+.avatar-menu::before {
+    content: "";
+    position: absolute;
+    left: -8px;
+    bottom: 12px; /* Căn chỉnh với tâm avatar */
+    width: 0;
+    height: 0;
+    border-top: 8px solid transparent;
+    border-bottom: 8px solid transparent;
+    border-right: 8px solid white;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateX(-10px); }
+    to { opacity: 1; transform: translateX(0); }
+}
+
+.avatar-menu ul {
+    list-style: none;
+    padding: 5px 0;
+}
+
+.avatar-menu li {
+    padding: 12px 15px;
+    font-size: 14px;
+    color: #333;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    transition: 0.2s;
+    margin-bottom: 0 !important;
+}
+
+.avatar-menu li:first-child {
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+}
+
+.avatar-menu li:last-child {
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+}
+
+.avatar-menu li:hover {
+    background: #f5f5f5;
+    color: #007bff;
+}
+
+.avatar-menu li i {
+    width: 16px;
+    text-align: center;
+}
+
+.avatar-menu li.logout {
+    color: #ff4757;
+    border-top: 1px solid #eee;
+}
+
+.avatar-menu li.logout:hover {
+    background: #fff5f6;
+    color: #ff4757;
+}

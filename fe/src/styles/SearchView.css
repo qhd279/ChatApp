@@ -1,0 +1,87 @@
+.search-item {
+    padding: 12px 15px;
+}
+
+.search-item-actions {
+    display: flex;
+    align-items: center;
+    margin-left: 10px;
+}
+
+.btn-action {
+    border: none;
+    border-radius: 4px;
+    padding: 6px 12px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.btn-action.add {
+    background: #007bff;
+    color: white;
+}
+
+.btn-action.add:hover {
+    background: #0056b3;
+}
+
+.btn-action.withdraw {
+    background: #f0f2f5;
+    color: #555;
+}
+
+.btn-action.withdraw:hover {
+    background: #e4e6eb;
+    color: #ff4757;
+}
+
+.action-group {
+    display: flex;
+    gap: 8px;
+}
+
+.btn-action.accept {
+    background: #2ecc71;
+    color: white;
+    padding: 6px 10px;
+}
+
+.btn-action.accept:hover {
+    background: #27ae60;
+}
+
+.btn-action.decline {
+    background: #ff4757;
+    color: white;
+    padding: 6px 10px;
+}
+
+.btn-action.decline:hover {
+    background: #e03131;
+}
+
+.status-label {
+    font-size: 12px;
+    color: #999;
+    font-weight: 600;
+}
+
+.status-label.blocked {
+    color: #ff4757;
+}
+
+.search-results .chat-info h4 {
+    margin-left: 10px;
+}
+
+
+.search-results .chat-info p {
+    font-size: 12px;
+    color: #888;
+    margin-left: 10px;
+}

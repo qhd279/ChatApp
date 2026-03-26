@@ -1,0 +1,11 @@
+.chat-screen {
+    display: none;
+    flex: 1;
+    flex-direction: column;
+    height: 100%;
+    overflow: hidden; /* Ngăn không cho nội dung bên trong làm giãn screen */
+}
+
+.chat-screen.active {
+    display: flex;
+}

@@ -1,0 +1,43 @@
+.main-chat {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+    height: 100vh;
+    overflow: hidden; /* Ngăn không cho main-chat tự giãn ra */
+}
+
+.chat-main-header {
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #ddd;
+}
+
+.user-status {
+    display: flex;
+    align-items: center;
+}
+
+.user-status img {
+    width: 40px;
+    border-radius: 50%;
+    margin-right: 12px;
+}
+
+.user-status h4 {
+    font-size: 16px;
+}
+
+.user-status span {
+    font-size: 12px;
+    color: #2ecc71;
+}
+
+.header-icons i {
+    margin-left: 20px;
+    color: #3498db;
+    cursor: pointer;
+    font-size: 18px;
+}

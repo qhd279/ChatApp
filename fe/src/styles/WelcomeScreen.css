@@ -1,0 +1,23 @@
+.welcome-screen {
+    flex: 1;
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #777;
+    background: #f9f9f9;
+}
+
+.welcome-screen.active {
+    display: flex;
+}
+
+.welcome-screen i {
+    font-size: 60px;
+    color: #007bff;
+    margin-bottom: 20px;
+}
+
+.welcome-screen h2 {
+    margin-bottom: 10px;
+}

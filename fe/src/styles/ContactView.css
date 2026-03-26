@@ -1,0 +1,57 @@
+.sidebar-contact-view {
+    display: none;
+    flex-direction: column;
+    height: 100%;
+}
+
+.contact-tabs {
+    display: flex;
+    border-bottom: 1px solid #ddd;
+}
+
+.contact-tabs .tab {
+    flex: 1;
+    padding: 12px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.contact-tabs .tab.active {
+    color: #007bff;
+    border-bottom: 2px solid #007bff;
+    font-weight: 600;
+}
+
+.contact-list {
+    display: none;
+}
+
+.contact-list.active {
+    display: block;
+}
+
+.friend-info {
+    flex: 1;
+}
+
+.friend-info h4 {
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+
+.friend-info p {
+    font-size: 13px;
+    color: #666;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 180px;
+}
+
+.empty-msg {
+    padding: 20px;
+    text-align: center;
+    color: #999;
+}
